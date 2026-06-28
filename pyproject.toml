@@ -1,0 +1,10 @@
+[project]
+name = 'prompt-vars-scan'
+version = '0.1.0'
+description = 'Scan Markdown prompt files for unused and undeclared template variables.'
+requires-python = '>=3.10'
+authors = [{ name = 'hecalvi' }]
+dependencies = []
+
+[project.scripts]
+pvars = 'pvars.cli:main'
